@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/GearRush-Racing-Games-Collection?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/GearRush-Racing-Games-Collection/total?style=flat-square" alt="Downloads" /></p>
 
-**GearRush** — High-speed driving, drifting, racing and vehicle customization in one app.
+**GearRush** — 高速驾驶、漂移、竞速与车辆改装集于一身。
 
-[**⬇ Download GearRush APK**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [全部版本](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [官方网站](https://wireonweblabs.netlify.app/app/gearrush)
+[**⬇ 下载 GearRush APK**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [全部版本](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [官方网站](https://wireonweblabs.netlify.app/app/gearrush)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="GearRush banner" />
@@ -22,12 +22,12 @@
 
 ## 功能亮点
 
-- **Diverse Racing Collection:** a wide variety of casual racing games in one app.
-- **Responsive Physics:** balanced handling with striking visual effects.
-- **Multiple Game Modes:** Career, Time Attack, Drift, Drag Race and more.
-- **Vehicle Customization:** custom paint styles and performance upgrades.
-- **Challenging Tracks:** tight city streets to winding mountain roads.
-- **Daily Milestones:** daily challenges with progress tracking and rewards.
+- **丰富赛车合集：** 单一应用内提供多种休闲竞速游戏。
+- **灵敏物理手感：** 平衡操控搭配醒目视觉效果。
+- **多种游戏模式：** 生涯、计时赛、漂移、直线加速等。
+- **车辆自定义：** 个性化涂装与性能升级。
+- **挑战性赛道：** 从狭窄城市街道到蜿蜒山路。
+- **每日里程碑：** 完成每日挑战，记录进度并领取奖励。
 
 ## 安装方法
 
@@ -40,4 +40,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: gearrush, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: gearrush, 赛车游戏, 驾驶游戏, 安卓游戏, 手机游戏, apk 下载</sub>

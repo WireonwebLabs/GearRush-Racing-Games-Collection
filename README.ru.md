@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/GearRush-Racing-Games-Collection?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/GearRush-Racing-Games-Collection/total?style=flat-square" alt="Downloads" /></p>
 
-**GearRush** — High-speed driving, drifting, racing and vehicle customization in one app.
+**GearRush** — Скоростная езда, дрифт, гонки и тюнинг автомобилей в одном приложении.
 
-[**⬇ Download GearRush APK**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [Все версии](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [Сайт](https://wireonweblabs.netlify.app/app/gearrush)
+[**⬇ Скачать GearRush APK**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [Все версии](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [Сайт](https://wireonweblabs.netlify.app/app/gearrush)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="GearRush banner" />
@@ -22,12 +22,12 @@
 
 ## Возможности
 
-- **Diverse Racing Collection:** a wide variety of casual racing games in one app.
-- **Responsive Physics:** balanced handling with striking visual effects.
-- **Multiple Game Modes:** Career, Time Attack, Drift, Drag Race and more.
-- **Vehicle Customization:** custom paint styles and performance upgrades.
-- **Challenging Tracks:** tight city streets to winding mountain roads.
-- **Daily Milestones:** daily challenges with progress tracking and rewards.
+- **Разнообразие гонок:** много казуальных гоночных игр в одном контейнере.
+- **Отзывчивая физика:** сбалансированное управление и эффектные визуальные эффекты.
+- **Несколько режимов:** Карьера, на время, Дрифт, Драг-рейс и др.
+- **Тюнинг автомобилей:** индивидуальная окраска и улучшения характеристик.
+- **Сложные трассы:** от узких городских улиц до извилистых горных дорог.
+- **Ежедневные цели:** задания для отслеживания прогресса и получения наград.
 
 ## Как установить
 
@@ -40,4 +40,4 @@
 
 Разработано [WireonwebLabs](https://wireonweblabs.netlify.app) · Поддержка: wireonweblabs@gmail.com
 
-<sub>Ключевые слова: gearrush, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Ключевые слова: gearrush, гоночные игры, вождение, игры android, мобильные игры, скачать apk</sub>

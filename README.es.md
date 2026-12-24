@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/GearRush-Racing-Games-Collection?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/GearRush-Racing-Games-Collection/total?style=flat-square" alt="Downloads" /></p>
 
-**GearRush** — High-speed driving, drifting, racing and vehicle customization in one app.
+**GearRush** — Conducción de alta velocidad, drifting, carreras y personalización en una app.
 
-[**⬇ Download GearRush APK**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/gearrush)
+[**⬇ Descargar GearRush APK**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [Todas las versiones](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [Sitio web](https://wireonweblabs.netlify.app/app/gearrush)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="GearRush banner" />
@@ -22,12 +22,12 @@
 
 ## Características
 
-- **Diverse Racing Collection:** a wide variety of casual racing games in one app.
-- **Responsive Physics:** balanced handling with striking visual effects.
-- **Multiple Game Modes:** Career, Time Attack, Drift, Drag Race and more.
-- **Vehicle Customization:** custom paint styles and performance upgrades.
-- **Challenging Tracks:** tight city streets to winding mountain roads.
-- **Daily Milestones:** daily challenges with progress tracking and rewards.
+- **Colección de carreras diversa:** gran variedad de juegos de conducción en un solo contenedor.
+- **Física receptiva:** manejo equilibrado junto con efectos visuales llamativos.
+- **Múltiples modos:** Carrera, Contrarreloj, Drift, Drag Race y más.
+- **Personalización de vehículos:** pinturas personalizadas y mejoras de rendimiento.
+- **Circuitos desafiantes:** desde calles urbanas estrechas hasta carreteras de montaña.
+- **Hitos diarios:** completa retos diarios para seguir tu progreso y ganar recompensas.
 
 ## Cómo instalar
 
@@ -40,4 +40,4 @@
 
 Creado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Soporte: wireonweblabs@gmail.com
 
-<sub>Palabras clave: gearrush, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Palabras clave: gearrush, juegos de carreras, conducción, juegos android, juegos móviles, descargar apk</sub>

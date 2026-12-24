@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/GearRush-Racing-Games-Collection?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/GearRush-Racing-Games-Collection/total?style=flat-square" alt="Downloads" /></p>
 
-**GearRush** — High-speed driving, drifting, racing and vehicle customization in one app.
+**GearRush** — 高速ドライブ、ドリフト、レース、車両カスタマイズをひとつに。
 
-[**⬇ Download GearRush APK**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/gearrush)
+[**⬇ GearRush APK をダウンロード**](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases/download/v15/GearRush-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/GearRush-Racing-Games-Collection/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/gearrush)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="GearRush banner" />
@@ -22,12 +22,12 @@
 
 ## 主な機能
 
-- **Diverse Racing Collection:** a wide variety of casual racing games in one app.
-- **Responsive Physics:** balanced handling with striking visual effects.
-- **Multiple Game Modes:** Career, Time Attack, Drift, Drag Race and more.
-- **Vehicle Customization:** custom paint styles and performance upgrades.
-- **Challenging Tracks:** tight city streets to winding mountain roads.
-- **Daily Milestones:** daily challenges with progress tracking and rewards.
+- **多彩なレースコレクション：** 多くのカジュアルレースを単一アプリに。
+- **反応の良い物理：** バランスの取れたハンドリングと印象的な演出。
+- **複数のゲームモード：** キャリア、タイムアタック、ドリフト、ドラッグレースなど。
+- **車両カスタマイズ：** オリジナル塗装と性能アップグレード。
+- **挑戦的なコース：** 狭い市街地から曲がりくねった山道まで。
+- **デイリーマイルストーン：** 日替わり課題で進捗と報酬を獲得。
 
 ## インストール方法
 
@@ -40,4 +40,4 @@
 
 開発 [WireonwebLabs](https://wireonweblabs.netlify.app) · サポート: wireonweblabs@gmail.com
 
-<sub>キーワード: gearrush, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>キーワード: gearrush, レースゲーム, ドライブゲーム, android ゲーム, モバイルゲーム, apk ダウンロード</sub>
